@@ -1,0 +1,36 @@
+{
+  "name": "Walkthrough",
+  "version": "1.0.0",
+  "description": "A CLI game to learn TypeScript basics",
+  "main": "dist/index.js",
+  "bin": {
+    "ts-learn": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "cli",
+    "game",
+    "learning",
+    "education"
+  ],
+  "author": "Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "figlet": "^1.6.0",
+    "inquirer": "^8.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/figlet": "^1.5.6",
+    "@types/inquirer": "^8.2.6",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
